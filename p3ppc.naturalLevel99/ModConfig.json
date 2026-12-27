@@ -1,0 +1,27 @@
+{
+  "ModId": "p3ppc.naturalLevel99",
+  "ModName": "Natural Level 99",
+  "ModAuthor": "Noradex",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Level 99 gives a normal HP and SP increase instead of maxing everyone out.",
+  "ModDll": "p3ppc.naturalLevel99.dll",
+  "ModIcon": "Preview.png",
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ModDependencies": [
+    "reloaded.sharedlib.hooks",
+    "Reloaded.Memory.SigScan.ReloadedII"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "p3p.exe"
+  ],
+  "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 764435
+    }
+  },
+  "ProjectUrl": "https://gamebanana.com/mods/764435"
+}
